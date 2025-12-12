@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "225724085872",
+    "project_id": "repaso-ad-ev1",
+    "storage_bucket": "repaso-ad-ev1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225724085872:android:75d7e5bb788ae3dbe826b5",
+        "android_client_info": {
+          "package_name": "com.example.repaso_ad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1KCaR4goqNiozwXI7HrV0oHMDBxKN654"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
